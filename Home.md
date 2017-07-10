@@ -1,5 +1,3 @@
-# SE Booking System의 Wiki 페이지 입니다.
-
 본 시스템은 다음과 같은 기능을 포함하고 있습니다.
 
 * [330 예약 기능 (330 classroom booking function)](https://github.com/kit-se/SE_Booking_System/wiki/330-Classromm-Booking-Function)
