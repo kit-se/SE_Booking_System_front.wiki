@@ -11,5 +11,6 @@
 * angular 4.X
 * scss
   * [material design for bootstrap](http://fezvrasta.github.io/bootstrap-material-design/)
+  * [ngx-bootstrap](http://valor-software.com/ngx-bootstrap/#/)
 * mysql
 * nodejs, express
