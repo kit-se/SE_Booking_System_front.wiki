@@ -10,5 +10,5 @@
 
 * angular 4.X
 * scss
-* mongodb
+* mysql
 * nodejs, express
