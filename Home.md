@@ -12,3 +12,8 @@
   * [ngx-bootstrap](http://valor-software.com/ngx-bootstrap/#/)
 * mysql
 * nodejs, express
+
+본 프로젝트는 다음과 같은 규칙을 사용합니다.
+
+* github flow
+* tslint for angular (+ indent space 4)
