@@ -1,8 +1,6 @@
 본 시스템은 다음과 같은 기능을 포함하고 있습니다.
 
-* [330 예약 기능 (330 classroom booking function)](https://github.com/kit-se/SE_Booking_System/wiki/330-Classromm-Booking-Function)
-* [신고 기능 (report function)](https://github.com/kit-se/SE_Booking_System_front/wiki/%EC%8B%A0%EA%B3%A0%EA%B8%B0%EB%8A%A5-(report-function))
-*
+[기능 명세](https://github.com/kit-se/SE_Booking_System_front/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8-(function-description))
 
 본 시스템은 다음과 같은 기술을 사용해 만들어졌습니다.
 
